@@ -34,6 +34,27 @@
 
 ---
 
+## Screens
+
+<table>
+  <tr>
+    <td width="25%"><a href="docs/app-store/01-meet.jpg"><img src="docs/app-store/01-meet.jpg" alt="Meet: A live room where everyone hears the same song at the same moment." /></a></td>
+    <td width="25%"><a href="docs/app-store/02-live.jpg"><img src="docs/app-store/02-live.jpg" alt="Live: Every Meet happening right now. See what’s playing, then join." /></a></td>
+    <td width="25%"><a href="docs/app-store/03-lyrics.jpg"><img src="docs/app-store/03-lyrics.jpg" alt="Lyrics: The words, line by line, in time with whatever’s playing." /></a></td>
+    <td width="25%"><a href="docs/app-store/04-feed.jpg"><img src="docs/app-store/04-feed.jpg" alt="Feed: Songs, polls, photos and voice notes from people you follow." /></a></td>
+  </tr>
+  <tr>
+    <td width="25%"><a href="docs/app-store/05-jam.jpg"><img src="docs/app-store/05-jam.jpg" alt="Jam: A private listening room for two, inside your messages." /></a></td>
+    <td width="25%"><a href="docs/app-store/06-messages.jpg"><img src="docs/app-store/06-messages.jpg" alt="Messages: Direct and group chats, topped with what friends are playing." /></a></td>
+    <td width="25%"><a href="docs/app-store/07-story.jpg"><img src="docs/app-store/07-story.jpg" alt="Story: A song, your words and your design, gone in 24 hours." /></a></td>
+    <td width="25%"><a href="docs/app-store/08-profile.jpg"><img src="docs/app-store/08-profile.jpg" alt="Profile: Your posts, your pinned song and what you’re hearing now." /></a></td>
+  </tr>
+</table>
+
+<sub>iOS mockups at the App Store 6.9-inch size (1320 × 2868); select one to open it full size. The screens are the app's own components rendered with sample people, songs and artwork, then placed in a drawn iPhone frame. Meets, Jams and playback are shown switched on; they are behind feature flags in the paused build.</sub>
+
+---
+
 ## Overview
 
 Track Meet is a cross-platform mobile app (iOS & Android, built with Expo) that turns listening to music into a shared, social experience. It connects to a user's Spotify account to read what they're playing and to drive playback, then layers a full social network on top — a feed, stories, direct messages, profiles, and two flagship "listen together" modes: **Meets** and **Jams**.
